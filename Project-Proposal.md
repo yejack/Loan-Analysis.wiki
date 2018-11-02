@@ -7,6 +7,6 @@ Our project will deal with lending data. We will seek to gain some insight as to
 4. How does the borrower’s credit age and loan amount related, and how does that differ among areas?
 
 # Datasets
-[LendingLoan](https://resources.lendingclub.com/LoanStats3a.csv.zip)
-[HouseholdIncome.CSV](https://www.kaggle.com/goldenoakresearch/us-household-income-stats-geo-locations)
+1. [LendingLoan](https://resources.lendingclub.com/LoanStats3a.csv.zip)
+2. [HouseholdIncome.CSV](https://www.kaggle.com/goldenoakresearch/us-household-income-stats-geo-locations)
 

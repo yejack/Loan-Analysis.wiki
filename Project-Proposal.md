@@ -1,0 +1,1 @@
+Our project will deal with lending data. We will seek to gain some insight as to what factors influence the probability of default on a loan and will attempt to construct a loan rating model using those insights.
